@@ -55,7 +55,7 @@ Continue from the next pending task.
 ## Repository structure
 
 ```text
-kiro-best-practices/
+kiro-ai-agent-context-transfer/
 ├── README.md
 ├── kiro-context-management.md
 └── HANDOFF.template.md
